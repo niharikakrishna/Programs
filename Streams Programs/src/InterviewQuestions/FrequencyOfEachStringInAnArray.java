@@ -6,6 +6,7 @@ import java.util.function.Function;
 import java.util.stream.Collectors;
 
 public class FrequencyOfEachStringInAnArray {
+    //CITI FSD
     public static void main(String[] args) {
         String[] arr = {"Java", "Spring", "Java", "Microservices", "Spring", "Java"};
         Map<String, Long> frequency = Arrays.stream(arr)
