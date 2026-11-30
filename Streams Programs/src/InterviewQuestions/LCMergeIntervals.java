@@ -5,6 +5,7 @@ import java.util.Arrays;
 import java.util.Comparator;
 import java.util.List;
 
+// HappiestMinds interview - L1
 public class LCMergeIntervals {
 
     public static void main(String[] args) {
